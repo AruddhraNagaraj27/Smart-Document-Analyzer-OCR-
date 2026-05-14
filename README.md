@@ -197,7 +197,7 @@ python launcher.py  # Choose option 4
 # 3. View the generated reports in output/ folder
 ```
 
-## Python API Usage 🐍
+## Python API Usage 
 
 ### Basic Example
 
@@ -335,7 +335,7 @@ smart-document-analyzer/
     └── extracted_text.txt
 ```
 
-## Module Documentation 📚
+## Module Documentation 
 
 ### ocr_processor.py
 
